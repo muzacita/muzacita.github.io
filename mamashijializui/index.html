@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媽媽_妈妈的温暖陪伴_母爱与家庭日常</title>
+<meta name="description" content="媽媽是家的温度：记录妈妈的日常、家风与陪伴，分享妈妈的手艺、健康与情绪关怀，让母亲的温柔被看见、被珍惜。">
+<meta name="keywords" content="媽媽,妈妈,母亲,母爱,家庭日常,陪伴,家风">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mama-home.example/">
+<meta property="og:title" content="媽媽_妈妈的温暖陪伴_母爱与家庭日常">
+<meta property="og:description" content="記錄媽媽的日常與手藝，分享母愛、家風與情緒關懷，讓溫柔被看見。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#b4557a;
+  --brand-dark:#8a3a5c;
+  --brand-soft:#f7e3ea;
+  --ink:#2c2630;
+  --ink-2:#56505c;
+  --line:#e5dbe1;
+  --bg:#fdf9fb;
+  --card:#ffffff;
+  --gold:#c99a4b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(76,44,62,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+ul{padding-left:1.1rem;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);display:inline-block;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+nav.main-nav{width:100%;}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:500;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#fdf4f8 0%,#f4e9f1 45%,#eef3f4 100%);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-dark);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.35;margin:0 0 1rem;}
+h1 em{font-style:normal;color:var(--brand-dark);}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;font-size:1.02rem;}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(180,85,122,.3);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.84rem;color:var(--ink-2);background:#fff;}
+
+/* section */
+section{padding:3.2rem 0;}
+.section-head{max-width:720px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.tagline{font-size:.82rem;letter-spacing:.16em;color:var(--brand);font-weight:700;}
+.band{background:var(--card);border-block:1px solid var(--line);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);letter-spacing:.02em;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0cfdd;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;gap:.55rem;}
+.card h3{margin:0;font-size:1.06rem;}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-dark);background:var(--brand-soft);
+  border-radius:999px;padding:.15rem .6rem;margin-right:.35rem;
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search-box input{
+  padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;min-width:11rem;background:#fff;color:var(--ink);
+}
+.empty-hint{color:var(--ink-2);font-size:.92rem;padding:.6rem 0;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  display:grid;grid-template-columns:9.2rem 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.timeline time{font-weight:700;color:var(--brand-dark);font-size:.92rem;}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* action bar */
+.action-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem 1.1rem;margin-top:1.6rem;align-items:center;
+}
+.action-bar .spacer{flex:1;}
+.act{
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand-dark);
+  border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.act:hover{background:#fff;border-color:var(--brand);}
+.act.on{background:var(--brand);color:#fff;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+footer.site-footer{background:#332a35;color:#e8dfe6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site-footer h3{font-size:1rem;margin:0 0 .6rem;color:#fff;}
+footer.site-footer p,footer.site-footer a{color:#d6c8d3;font-size:.9rem;}
+footer.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+footer.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #493d4b;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#b6a8b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(138,58,92,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{display:none;border-top:1px solid var(--line);margin-top:.5rem;padding-top:.5rem;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;}
+  section{padding:2.2rem 0;}
+  .cards{grid-template-columns:1fr;}
+  .timeline li{grid-template-columns:1fr;gap:.35rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>媽媽</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">妈妈的日常</a></li>
+        <li><a href="#moments">家风瞬间</a></li>
+        <li><a href="#recipes">妈妈的手艺</a></li>
+        <li><a href="#care">健康与情绪</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">参与记录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">母親 · 家風 · 日常</span>
+        <h1 id="heroTitle">媽媽，是家里<em>最温柔的天光</em><br>也是那些被忽略的日常</h1>
+        <p>我們想用真實的記錄告訴你：媽媽的價值不只在節日的一束花里，而在她每天清晨的腳步聲、冰箱里的湯、電話那頭的「吃過了嗎」。這裡收集成千上萬個家庭的細微瞬間，關於手藝、關於健康、關於情緒，也關於我們如何看待那位把世界讓給孩子的人。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#recipes">看看妈妈的手艺</a>
+          <a class="btn btn-ghost" href="#story">阅读今日记录</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70" alt="妈妈在厨房里为家人准备的清晨饭菜" loading="lazy" width="900" height="600">
+        <figcaption>清晨六点，妈妈把一天的秩序提前摆上了餐桌。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" class="band" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">MOMENTS OF A MOTHER</p>
+        <h2 id="storyTitle">妈妈的日常：被时间温柔对待的细节</h2>
+        <p>我们走访了不同城市、不同年龄的家庭，记录了妈妈们一天里最容易被忽略的十几个瞬间。它们平淡、琐碎，却构成了一个家真正的底色。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="妈妈在窗边整理晾晒的衣物" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>晾衣服的顺序</h3>
+            <p>妈妈总是先晾孩子的衬衫，再晾自己的。她说孩子的衣服要见太阳，自己的可以晚一点。这个顺序她做了二十多年，谁都没教过。</p>
+            <div><span class="tag">家庭日常</span><span class="tag">习惯</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="妈妈与孩子在客厅一起包饺子" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>周末的面团</h3>
+            <p>一块面团能撑起一个下午。妈妈的手掌压下去，孩子的手掌跟上来，面皮上的褶皱就是最朴素的传承。</p>
+            <div><span class="tag">陪伴</span><span class="tag">手艺</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="妈妈戴着围裙在厨房准备晚饭" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>冰箱里的备忘录</h3>
+            <p>门上的便利贴写着「汤在第几层」「药放抽屉」，字迹潦草却清楚。那是妈妈留给整个家的坐标，也是她安静的爱。</p>
+            <div><span class="tag">家风</span><span class="tag">厨房</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>3,200+</strong><span>家庭记录投稿</span></div>
+        <div class="stat"><strong>46</strong><span>城市走访样本</span></div>
+        <div class="stat"><strong>18</strong><span>年记录周期</span></div>
+        <div class="stat"><strong>97%</strong><span>读者说更懂妈妈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="moments" aria-labelledby="momentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">FAMILY TIMELINE</p>
+        <h2 id="momentsTitle">家风瞬间：一条关于妈妈的年度时间线</h2>
+        <p>我们按季节整理了这一年的观察笔记。每一个节点，都指向同一件事——妈妈用重复的劳动，让家庭有了稳定的节律。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-03-08">2026年3月 · 春</time>
+          <div>
+            <h3>第一锅艾草青团</h3>
+            <p>节气前后，妈妈们会互相交换采来的艾草。她们在微信群里报出「我这边有」，然后把多的分给楼上楼下的邻居。妈妈的社交，常常从一篮子野菜开始。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-06-15">2026年6月 · 夏</time>
+          <div>
+            <h3>梅雨季的除湿与唠叨</h3>
+            <p>衣柜塞进一包包除湿袋，鞋柜边缘被反复擦干。妈妈对潮湿的警觉，总比天气预报早一步。她说的那句「衣服要干透」，其实是另一种关心。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-09-20">2026年9月 · 秋</time>
+          <div>
+            <h3>开学季的台灯与便当</h3>
+            <p>妈妈把水果切成小块装进盒子，把校服袖口缝紧一圈。孩子只看到便当，没看到凌晨的灯；老师只看到作业，没看到签字时那支削短的笔。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-20">2026年12月 · 冬</time>
+          <div>
+            <h3>冬至前后的汤锅</h3>
+            <p>萝卜、山药、排骨按顺序下锅，妈妈不用看表，凭听声音就知道火候。她说冬天的家要有一点热气，人才不会散。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="recipes" class="band" aria-labelledby="recipesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">HANDS &amp; RECIPES</p>
+        <h2 id="recipesTitle">妈妈的手艺：可以检索的家常档案</h2>
+        <p>按主题筛选妈妈们最常做的家常菜与生活技巧。搜索框支持即时过滤，输入「汤」「饺子」「艾草」等关键词试试看。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="手艺主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="汤品" aria-pressed="false">汤品</button>
+        <button class="chip" data-filter="面食" aria-pressed="false">面食</button>
+        <button class="chip" data-filter="节令" aria-pressed="false">节令</button>
+        <button class="chip" data-filter="小技巧" aria-pressed="false">小技巧</button>
+        <div class="search-box">
+          <label for="recipeSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索妈妈的手艺</label>
+          <input id="recipeSearch" type="search" placeholder="搜索手艺档案…" autocomplete="off">
+        </div>
+      </div>
+      <div class="cards" id="recipeList">
+        <article class="card" data-tags="汤品">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=70" alt="砂锅里正在慢炖的萝卜排骨汤" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>萝卜排骨汤的听声火候</h3>
+            <p>妈妈判断汤好没好，靠的是盖子边上的咕嘟声。大火催香、小火养味，起锅前十分钟才放盐，汤色清亮不浑。</p>
+            <div><span class="tag">汤品</span><span class="tag">冬季</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="面食">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="妈妈手工擀制的面皮与馅料" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>一捧面，二十颗饺子</h3>
+            <p>面团的软硬决定饺子的口感，妈妈的手背是最好的温度计。她说面要「醒得住」，人生也要留一点发酵的时间。</p>
+            <div><span class="tag">面食</span><span class="tag">周末</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="节令">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="节令时用于制作青团的艾草与糯米" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>艾草青团的清香分寸</h3>
+            <p>焯水去涩、过凉保色，糖要少放，让草香站得住。妈妈包青团时会留两个没有馅的，是给家里最小的孩子准备的。</p>
+            <div><span class="tag">节令</span><span class="tag">清明</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="小技巧">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="妈妈打理整洁的家居收纳与清洁用品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>家的清洁顺序学</h3>
+            <p>从上到下、从里到外，妈妈从不来回折返。她用一块旧毛巾完成大半清洁，说好用的工具不在于新，而在于顺手。</p>
+            <div><span class="tag">小技巧</span><span class="tag">家务</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="汤品 小技巧">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="妈妈盛好的一碗热汤与配菜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>剩菜翻新的三种思路</h3>
+            <p>妈妈很少倒掉食物。剩米饭做糍粑、剩汤面煮杂粮、剩青菜配鸡蛋饼，她用一点点变化让餐桌重新热闹起来。</p>
+            <div><span class="tag">汤品</span><span class="tag">节约</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="面食 节令">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="妈妈在厨房揉面制作节日食品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>年节的发面计划</h3>
+            <p>妈妈会提前一天把面发上，温度、湿度、时间都记在本子上。她说发面失败不丢人，重要的是把一家人叫回桌边。</p>
+            <div><span class="tag">面食</span><span class="tag">节令</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的手艺档案，换个关键词试试，例如「汤」「饺子」「艾草」。</p>
+    </div>
+  </section>
+
+  <section id="care" aria-labelledby="careTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">HEALTH &amp; EMOTION</p>
+        <h2 id="careTitle">健康与情绪：看见妈妈的疲惫，也是爱的一部分</h2>
+        <p>我们采访了多位家庭健康顾问与心理咨询师，整理出妈妈群体最常遇到的身体与情绪困扰，以及家人在日常生活中可以做到的小事。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="妈妈在公园中进行适度的晨间伸展" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>肩颈与腰背：家务里的隐形负荷</h3>
+            <p>长期低头切菜、弯腰拖地，妈妈们的肩颈问题往往被当成「习惯了」。建议每次家务不超过四十分钟就做一次转头与扩胸，配合每天十五分钟的温和拉伸。</p>
+            <div><span class="tag">身体健康</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70" alt="妈妈与朋友在咖啡馆安静交谈" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>情绪出口：别让妈妈只做「不累的人」</h3>
+            <p>很多妈妈习惯把情绪压在家务之后。家人可以每周安排一次「妈妈免打扰时间」，听她说说自己的事，而不是只汇报家里的事。</p>
+            <div><span class="tag">情绪关怀</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=800&q=70" alt="妈妈与家人一起在餐桌前用餐交流" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>体检与用药：一份家庭备忘清单</h3>
+            <p>把妈妈的体检日期、常用药、过敏史写在冰箱旁，家庭成员共享。比起临时提醒，固定的清单更有安全感，也减少她的记忆负担。</p>
+            <div><span class="tag">健康清单</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-bar" aria-label="互动操作">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">复制本页链接</button>
+        <span class="spacer"></span>
+        <span style="font-size:.86rem;color:var(--ink-2);">分享给同样想记录妈妈的人</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">QUESTIONS</p>
+        <h2 id="faqTitle">常见疑问：关于记录妈妈这件事</h2>
+        <p>整理自读者来信，点击问题即可展开回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么要花时间记录妈妈，而不是发朋友圈？</button>
+          <div class="faq-a">朋友圈是一瞬，记录是一段。把妈妈做饭的步骤、收拾房间的顺序、常说的几句话写下来，几年后它们会成为这个家庭独有的档案，比照片更耐读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">妈妈不喜欢被拍，怎么记录？</button>
+          <div class="faq-a">先记录物，再记录人。拍她的食谱、工具、手写便条、她常坐的位置，逐步让她适应镜头的存在。大多数妈妈反对的不是记录，而是「被刻意摆拍」。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">异地生活，如何参与家庭记录？</button>
+          <div class="faq-a">每周固定一次十分钟的通话，问三件具体的小事：今天吃了什么、和谁说话、家里哪里需要修。把答案记下来，比一次长聊更有连续性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些内容可以直接投稿吗？</button>
+          <div class="faq-a">可以。请在页面底部的「参与记录」入口留下你的联系方式与一段文字简介，我们会在两周内回复，帮助你整理成完整的家庭故事。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tagline">JOIN US</p>
+        <h2 id="joinTitle">参与记录：把你的媽媽写进时间里</h2>
+        <p>我们相信，家庭记忆需要被主动保存。无论是一道传了三代的菜、一句妈妈的口头禅，还是一张旧照片背后的故事，都值得留下。你可以提交文字、图片或一段语音转写，我们会协助整理，并在征得同意后发布。</p>
+        <p>我们也欢迎教师、社区工作者、家庭护理从业者参与共建，提供适合不同地域与生活场景的记录方法。所有投稿内容都会经过编辑核对，避免对个人隐私造成困扰。</p>
+        <div class="btn-row" style="margin-top:1.1rem;">
+          <button class="btn btn-primary" id="submitBtn">提交我的记录</button>
+          <a class="btn btn-ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>媽媽</h3>
+        <p>一个关于妈妈日常、家风与陪伴的记录计划。我们关心妈妈的手艺，也关心她的手是否酸痛；关心她炒的菜，也关心她今天有没有笑。妈妈不该只被赞美，更该被理解。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">妈妈的日常</a></li>
+          <li><a href="#moments">家风瞬间</a></li>
+          <li><a href="#recipes">妈妈的手艺</a></li>
+          <li><a href="#care">健康与情绪</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于妈妈</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">参与记录</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 媽媽 家庭记录计划 · 用心记录母亲与家庭日常</span>
+      <span>更新于 2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"媽媽",
+  "alternateName":"媽媽家庭记录计划",
+  "url":"https://www.mama-home.example/",
+  "description":"記錄媽媽的日常、家風與陪伴，分享媽媽的手藝、健康與情緒關懷。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"媽媽 家庭记录计划"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#recipeList .card');
+  var searchInput=document.getElementById('recipeSearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var okFilter=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okSearch=(q==='')||text.indexOf(q)>-1||tags.toLowerCase().indexOf(q)>-1;
+      var show=okFilter&&okSearch;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 点赞 ';
+    toast(liked?'谢谢你的喜欢，妈妈会收到这份心意':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    toast(faved?'已收藏到你的记录清单':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，快分享给家人吧');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制，快分享给家人吧');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    toast('投稿通道已开启：请留下你的联系方式与一段文字简介，编辑会在两周内回复');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
